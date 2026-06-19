@@ -1,68 +1,38 @@
-# 📇 Agenda de Contatos - Python
+# Agenda de Contatos
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Rocketseat-8257E6?style=for-the-badge&logo=rocket&logoColor=white" alt="Rocketseat"/>
-</div>
+Aplicação de linha de comando em Python para gerenciar contatos: adicionar, listar, editar, favoritar e remover.
 
-## 📋 Sobre o Projeto
+Desenvolvido como Desafio 01 da formação Python da [Rocketseat](https://www.rocketseat.com.br/), aplicando estruturas de dados, funções, controle de fluxo e formatação de saída no terminal.
 
-Este projeto é o **Desafio 01** da formação Python da [Rocketseat](https://www.rocketseat.com.br/). Trata-se de uma aplicação de linha de comando para gerenciar uma agenda de contatos, permitindo adicionar, editar, deletar e marcar contatos como favoritos.
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-O projeto foi desenvolvido com o objetivo de aplicar conceitos fundamentais de Python, incluindo:
-- Estruturas de dados (listas e dicionários)
-- Funções
-- Loops e condicionais
-- Entrada e saída de dados
-- Formatação de texto com códigos ANSI
+---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
-A aplicação oferece as seguintes funcionalidades:
+- Adicionar contato (nome, telefone, email)
+- Listar todos os contatos
+- Editar contato existente
+- Marcar/desmarcar contato como favorito
+- Listar apenas favoritos
+- Apagar contato
 
-- ✅ **Adicionar contato** - Cadastre novos contatos com nome, telefone e email
-- 📋 **Listar contatos** - Visualize todos os contatos cadastrados
-- ✏️ **Editar contato** - Atualize as informações de um contato existente
-- ⭐ **Favoritar contato** - Marque contatos importantes como favoritos
-- 🚫 **Remover favorito** - Desmarque contatos da lista de favoritos
-- 💛 **Listar favoritos** - Visualize apenas os contatos marcados como favoritos
-- 🗑️ **Apagar contato** - Remova contatos da agenda
+---
 
-## 🎨 Interface
+## Como executar
 
-A aplicação utiliza códigos ANSI para colorir o terminal, tornando a experiência mais agradável:
+Requer Python 3.x.
 
-- 🟣 **Roxo** - Títulos
-- 🟡 **Amarelo** - Contatos favoritos
-- 🟢 **Verde** - Mensagens de sucesso
-- 🔴 **Vermelho** - Mensagens de erro e avisos
-
-## 🚀 Como Executar
-
-### Pré-requisitos
-
-- Python 3.x instalado em sua máquina
-
-### Passos
-
-1. Clone este repositório:
 ```bash
-git clone https://github.com/seu-usuario/agenda-contatos-python.git
-```
-
-2. Navegue até o diretório do projeto:
-```bash
-cd agenda-contatos-python
-```
-
-3. Execute o programa:
-```bash
+git clone https://github.com/igorland1/agenda-contatos.git
+cd agenda-contatos
 python projeto.py
 ```
 
-## 💻 Como Usar
+---
 
-Ao executar o programa, você verá um menu com 8 opções:
+## Uso
 
 ```
 Aplicativo Agenda de Contatos
@@ -77,54 +47,39 @@ Aplicativo Agenda de Contatos
 8 - Sair
 ```
 
-Digite o número correspondente à ação desejada e siga as instruções na tela.
-
-## 🗂️ Estrutura do Código
-
-```python
-# Classes e Funções principais:
-- Cores: Define as cores ANSI para formatação do terminal
-- adicionar_contato(): Adiciona um novo contato à agenda
-- listar_contatos(): Exibe todos os contatos cadastrados
-- editar_contato(): Permite editar informações de um contato
-- favoritar_contato(): Marca um contato como favorito
-- remover_favorito(): Remove a marcação de favorito
-- listar_favoritos(): Exibe apenas contatos favoritos
-- apagar_contato(): Remove um contato da agenda
-```
-
-## 🎯 Objetivos de Aprendizado
-
-Este desafio permitiu praticar:
-
-- ✅ Manipulação de listas e dicionários
-- ✅ Criação e utilização de funções
-- ✅ Controle de fluxo com loops e condicionais
-- ✅ Validação de entrada do usuário
-- ✅ Formatação e estilização de saída no terminal
-- ✅ Organização e estruturação de código
-
-## 📝 Regras da Aplicação
-
-- Cada contato possui: nome, telefone, email e status de favorito
-- É possível ter múltiplos contatos favoritos
-- Os contatos são armazenados em memória durante a execução
-- A numeração dos contatos é gerada automaticamente
-
-## 🤝 Contribuindo
-
-Contribuições são sempre bem-vindas! Sinta-se à vontade para abrir uma issue ou enviar um pull request.
-
-## 📄 Licença
-
-Este projeto está sob a licença MIT.
-
-## 👨‍💻 Autor
-
-Desenvolvido com 💜 durante a formação Python da Rocketseat
+Digite o número da opção desejada e siga as instruções no terminal.
 
 ---
 
-<div align="center">
-  Feito por Igor Landi 🚀
-</div>
+## Estrutura do código
+
+| Função                | Responsabilidade                          |
+|------------------------|--------------------------------------------|
+| `adicionar_contato()`  | Cadastra um novo contato                  |
+| `listar_contatos()`    | Exibe todos os contatos cadastrados       |
+| `editar_contato()`     | Atualiza nome, telefone ou email          |
+| `favoritar_contato()`  | Marca um contato como favorito            |
+| `remover_favorito()`   | Desmarca um contato favorito              |
+| `listar_favoritos()`   | Exibe apenas os contatos favoritados      |
+| `apagar_contato()`     | Remove um contato da agenda               |
+
+Cores no terminal são aplicadas via códigos ANSI (classe `Cores`): roxo para títulos, amarelo para favoritos, verde para sucesso e vermelho para erros/avisos.
+
+---
+
+## Regras
+
+- Cada contato possui: nome, telefone, email e status de favorito.
+- É possível ter múltiplos contatos favoritos.
+- Os dados são armazenados em memória — não há persistência entre execuções.
+- A numeração dos contatos é gerada automaticamente pela ordem da lista.
+
+---
+
+## Licença
+
+MIT — veja [LICENSE](LICENSE) para detalhes.
+
+---
+
+**Feito por [Igor Landi](https://github.com/igorland1)**
